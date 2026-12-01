@@ -58,13 +58,14 @@ define gui.interface_text_color = "#ffffff"
 ## Fonts and Font Sizes ########################################################
 
 ## The font used for in-game text.
-define gui.text_font = "fonts/msyh.ttc"
+## cjk_font() 见 zh_font.rpy：有微软雅黑就用，没有退回内置开源字体。
+define gui.text_font = cjk_font()
 
 ## The font used for character names.
-define gui.name_text_font = "fonts/msyhbd.ttc"
+define gui.name_text_font = cjk_font(bold=True)
 
 ## The font used for out-of-game text.
-define gui.interface_text_font = "fonts/msyh.ttc"
+define gui.interface_text_font = cjk_font()
 
 ## The size of normal dialogue text.
 define gui.text_size = gui.scale(26)

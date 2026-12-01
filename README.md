@@ -82,9 +82,13 @@ docs/screenshots/    README 配图
 2. 把仓库放进 SDK 的 `projects/` 目录，或用启动器指定项目目录
 3. 启动项目
 
-> **素材未入库**：背景与立绘在 `.gitignore` 里排除（约 100 MB），字体因体积与授权原因也不分发。
-> 想跑起来请用 `Releases` 里的 Windows 包；要从源码构建素材，把源图放到 `tools/` 约定的目录后
-> 执行 `python tools/build_assets.py`，并把中文字体放进 `game/fonts/`。
+中文字体已经内置兜底：仓库里带了一份可再分发的 `SourceHanSansLite.ttf`，
+`game/zh_font.rpy` 会优先用微软雅黑、加载不到就退回它，所以不用装字体也能跑。
+
+> **背景与立绘未入库**：二进制约 100 MB，在 `.gitignore` 里排除，
+> 想直接玩请用 `Releases` 里的 Windows 包；要从源码重建素材，把源图放到 `tools/`
+> 约定的目录后执行 `python tools/build_assets.py`。
+
 
 ## 剧本与素材
 

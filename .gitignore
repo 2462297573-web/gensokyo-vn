@@ -20,14 +20,16 @@
 /dialogue.txt
 /strings.json
 
-# 体积大 / 有授权问题的素材：不进仓库，用 Releases 分发成品
+# 体积大的素材：不进仓库，用 Releases 分发成品
 /game/images/
-/game/fonts/
 /game/audio/
+
+# 字体：只带一个可再分发的开源字体（OFL），微软雅黑需自备、不入库
+/game/fonts/*
+!/game/fonts/SourceHanSansLite.ttf
+!/game/fonts/README.md
 
 # 中间产物
 /shots/
 /photos/
 /photos_out/
-*.ttc
-*.ttf
