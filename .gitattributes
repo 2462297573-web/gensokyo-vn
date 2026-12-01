@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.rpy  text eol=lf
+*.rpyc -text
+*.png  binary
+*.jpg  binary
+*.ttf  binary
+*.ttc  binary

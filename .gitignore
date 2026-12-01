@@ -1,0 +1,33 @@
+# Ren'Py 运行时生成的文件
+/game/saves/
+/game/cache/
+
+# 编译产物
+/game/**/*.rpyc
+/game/**/*.rpymc
+/game/**/*.bak
+/game/**/*.new
+/game/**/*.old
+
+# 运行日志与错误
+/errors.txt
+/files.txt
+/image_cache.txt
+/log.txt
+/save_dump.txt
+/traceback.txt
+/dialogue.tab
+/dialogue.txt
+/strings.json
+
+# 体积大 / 有授权问题的素材：不进仓库，用 Releases 分发成品
+/game/images/
+/game/fonts/
+/game/audio/
+
+# 中间产物
+/shots/
+/photos/
+/photos_out/
+*.ttc
+*.ttf
